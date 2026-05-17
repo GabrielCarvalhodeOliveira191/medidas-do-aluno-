@@ -1,0 +1,357 @@
+           * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+                text-decoration: none;
+                font-family: Montserrat, Arial, Helvetica, sans-serif;
+            }
+ 
+            :root {
+                --cor-principal: #FF0004;
+                --cor-secundaria: #F96851;
+                --cor-fundo: #FFFFF3;
+                --cor-texto: #000000;
+                --cor-texto-secundario: #9B9B9B;
+                --cor-verde: #2ECC71;
+            }
+ 
+            body {
+                background-color: var(--cor-fundo);
+                color: var(--cor-texto);
+                min-height: 100vh;
+                display: flex;
+            }
+ 
+            /* ===== ASIDE ===== */
+            aside {
+                width: 200px;
+                min-height: 100vh;
+                background-color: var(--cor-principal);
+                display: flex;
+                flex-direction: column;
+                align-items: flex-start;
+                padding-top: 20px;
+                position: fixed;
+                top: 0;
+                left: 0;
+            }
+ 
+            .logo {
+                color: var(--cor-fundo);
+                font-size: 22px;
+                font-weight: 900;
+                font-style: italic;
+                padding: 0 22px;
+                margin-bottom: 35px;
+            }
+ 
+            aside nav {
+                display: flex;
+                flex-direction: column;
+                width: 100%;
+                gap: 2px;
+            }
+ 
+            aside nav a {
+                color: var(--cor-fundo);
+                font-weight: 700;
+                font-size: 15px;
+                padding: 13px 22px;
+                transition: background-color 0.2s;
+                display: block;
+                width: 100%;
+            }
+ 
+            aside nav a:hover {
+                background-color: rgba(0,0,0,0.3);
+            }
+ 
+            aside nav a.ativo {
+                background-color: var(--cor-fundo);
+                color: var(--cor-texto);
+                border-radius: 0 25px 25px 0;
+                width: calc(100% - 10px);
+                font-weight: 800;
+            }
+ 
+            .perfil-usuario {
+                margin-top: auto;
+                width: 100%;
+                padding: 15px;
+            }
+ 
+            .perfil-card {
+                background-color: rgba(0,0,0,0.2);
+                border-radius: 10px;
+                padding: 12px;
+            }
+ 
+            .perfil-topo {
+                display: flex;
+                align-items: center;
+                gap: 10px;
+            }
+ 
+            .perfil-avatar {
+                width: 42px;
+                height: 42px;
+                border-radius: 50%;
+                background-color: #bbb;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                overflow: hidden;
+                border: 2px solid var(--cor-fundo);
+                flex-shrink: 0;
+            }
+ 
+            .perfil-avatar img {
+                width: 50px;
+            }
+ 
+            .perfil-info p {
+                color: var(--cor-fundo);
+                font-weight: 700;
+                font-size: 13px;
+            }
+ 
+            .perfil-info span {
+                color: var(--cor-secundaria);
+                font-size: 11px;
+                font-weight: 600;
+            }
+ 
+            .nivel-info {
+                margin-top: 10px;
+            }
+ 
+            .nivel-texto {
+                color: var(--cor-fundo);
+                font-size: 11px;
+                font-weight: 700;
+                margin-bottom: 5px;
+            }
+ 
+            .barra-xp {
+                width: 100%;
+                height: 6px;
+                background-color: rgba(255,255,255,0.25);
+                border-radius: 10px;
+                overflow: hidden;
+            }
+ 
+            .barra-xp-preenchida {
+                height: 100%;
+                width: 62.5%;
+                background-color: #FFD700;
+                border-radius: 10px;
+            }
+ 
+            .xp-texto {
+                color: rgba(255,255,255,0.7);
+                font-size: 10px;
+                margin-top: 4px;
+                text-align: right;
+            }
+ 
+            .conteudo-principal {
+                margin-left: 200px;
+                flex: 1;
+                display: flex;
+                flex-direction: column;
+                min-height: 100vh;
+            }
+ 
+            .conteudo {
+                padding: 36px 40px;
+                flex: 1;
+            }
+ 
+            .area-composicao {
+                display: flex;
+                gap: 130px;
+                margin-bottom: 30px;
+            }
+ 
+            .card-grafico {
+                background-color: #fff;
+                border: 1px solid #e0e0e0;
+                border-radius: 10px;
+                padding: 20px;
+                width: 300px;
+            }
+ 
+            .card-grafico img {
+                width: 100%;
+                display: block;
+            }
+ 
+            .metricas {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                grid-template-rows: 1fr 1fr;
+                gap: 20px;
+                width: 500px;
+            }
+ 
+            .card-metrica {
+                background-color: #fff;
+                border: 1px solid #e0e0e0;
+                border-radius: 10px;
+                padding: 12px 30px;
+                display: flex;
+                align-items: center;
+                gap: 20px;
+            }
+ 
+            .card-metrica-icone {
+                width: 40px;
+                height: 40px;
+                border: 1px solid #e0e0e0;
+                border-radius: 8px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 18px;
+                flex-shrink: 0;
+            }
+ 
+            .card-metrica-titulo {
+                font-size: 11px;
+                font-weight: 700;
+                color: var(--cor-texto-secundario);
+                margin-bottom: 1px;
+            }
+ 
+            .card-metrica-valor {
+                font-size: 20px;
+                font-weight: 900;
+                color: var(--cor-texto);
+            }
+ 
+            .card-metrica-variacao {
+                font-size: 11px;
+                font-weight: 700;
+                margin-top: 1px;
+                white-space: nowrap;
+            }
+ 
+            .variacao-verde {
+                color: var(--cor-verde);
+            }
+ 
+            .area-medidas {
+                background-color: #fff;
+                border: 1px solid #e0e0e0;
+                border-radius: 10px;
+                overflow: hidden;
+            }
+ 
+            .cabecalho-medidas {
+                display: flex;
+                align-items: center;
+                gap: 10px;
+                padding: 18px 24px;
+                border-bottom: 1px solid #e0e0e0;
+            }
+ 
+            .cabecalho-medidas-icone {
+                font-size: 20px;
+            }
+ 
+            .cabecalho-medidas h3 {
+                font-size: 16px;
+                font-weight: 800;
+            }
+ 
+            table {
+                width: 100%;
+            }
+ 
+            thead tr {
+                background-color: #f5f5f5;
+                border-bottom: 2px solid #e0e0e0;
+            }
+ 
+            thead th {
+                padding: 12px 24px;
+                text-align: left;
+                font-size: 11px;
+                font-weight: 700;
+                color: var(--cor-texto-secundario);
+            }
+ 
+            .th-data {
+                display: block;
+                font-size: 10px;
+                font-weight: 500;
+                text-transform: none;
+            }
+ 
+            tbody tr {
+                border-bottom: 1px solid #f0f0f0;
+                transition: background-color 0.15s;
+            }
+ 
+            tbody tr:last-child {
+                border-bottom: none;
+            }
+ 
+            tbody tr:hover {
+                background-color: #fafafa;
+            }
+ 
+            tbody td {
+                padding: 14px 24px;
+                font-size: 13px;
+            }
+ 
+            .celula-medida {
+                display: flex;
+                align-items: center;
+                gap: 10px;
+            }
+ 
+            .icone-medida {
+                font-size: 16px;
+                width: 22px;
+                text-align: center;
+            }
+ 
+            .nome-medida {
+                font-weight: 600;
+                font-size: 13px;
+            }
+ 
+            .valor-atual {
+                font-weight: 700;
+                font-size: 14px;
+            }
+ 
+            .valor-anterior {
+                font-size: 13px;
+                color: var(--cor-texto-secundario);
+            }
+ 
+            .etiqueta-variacao {
+                display: inline-flex;
+                align-items: center;
+                gap: 3px;
+                font-size: 12px;
+                font-weight: 700;
+                padding: 3px 10px;
+                border-radius: 6px;
+                color: var(--cor-verde);
+                background-color: rgba(46, 204, 113, 0.1);
+            }
+
+            footer {
+                background-color: var(--cor-principal);
+                padding: 20px 35px;
+                text-align: right;
+            }
+ 
+            footer p {
+                color: var(--cor-fundo);
+                font-size: 16px;
+            }
